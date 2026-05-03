@@ -1,0 +1,36 @@
+{
+  "name": "ningtang-openclaw-enterprise-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:backend": "bash scripts/start-widget-backend.sh",
+    "dev:backend:stop": "bash scripts/stop-widget-backend.sh",
+    "dev:backend:status": "bash scripts/widget-backend-status.sh",
+    "dev:stack": "bash scripts/start-local-stack.sh",
+    "dev:lan": "bash scripts/start-lan-stack.sh",
+    "doctor": "bash scripts/doctor-local-services.sh",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test:e2e": "node node_modules/playwright/cli.js test",
+    "test:hotspot:real": "node scripts/check-literature-hotspot-real-task.mjs",
+    "test:e2e:widget": "bash scripts/run-web-widget-regression.sh",
+    "test:e2e:widget:ux": "bash scripts/run-web-widget-regression.sh tests/e2e/web-widget-compact-ux.spec.ts",
+    "test:e2e:widget:multiuser": "bash scripts/run-web-widget-regression.sh tests/e2e/web-widget-multi-user.spec.ts"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "dompurify": "^3.3.3",
+    "element-plus": "^2.11.1",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.0",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.2",
+    "vue-tsc": "^2.2.8"
+  }
+}

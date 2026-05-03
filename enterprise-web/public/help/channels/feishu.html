@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>飞书接入说明</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0b1220;
+        --panel: #121b2c;
+        --muted: #93a4bd;
+        --text: #e8eef8;
+        --line: #263248;
+        --accent: #6cb6ff;
+        --accent-soft: rgba(108, 182, 255, 0.12);
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font: 15px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background: linear-gradient(180deg, #0b1220, #0f1728 42%, #101a2b);
+        color: var(--text);
+      }
+      .wrap { max-width: 920px; margin: 0 auto; padding: 40px 20px 64px; }
+      .hero, .card {
+        background: rgba(18, 27, 44, 0.92);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        box-shadow: 0 14px 40px rgba(0, 0, 0, 0.22);
+      }
+      .hero { padding: 28px; margin-bottom: 20px; }
+      .card { padding: 24px 28px; margin-top: 16px; }
+      h1, h2, h3 { margin: 0 0 12px; line-height: 1.3; }
+      h1 { font-size: 30px; }
+      h2 { font-size: 20px; margin-top: 6px; }
+      h3 { font-size: 16px; margin-top: 18px; }
+      p, li { color: var(--text); }
+      .muted { color: var(--muted); }
+      .badge, .nav a {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 10px;
+        border-radius: 999px;
+        background: var(--accent-soft);
+        border: 1px solid rgba(108, 182, 255, 0.18);
+        color: #cfe7ff;
+        text-decoration: none;
+        font-size: 13px;
+      }
+      .nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+      ol, ul { margin: 8px 0 0 20px; padding: 0; }
+      code {
+        padding: 2px 6px;
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.06);
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 13px;
+      }
+      .note {
+        padding: 12px 14px;
+        border-radius: 14px;
+        border: 1px solid rgba(255, 196, 89, 0.22);
+        background: rgba(255, 196, 89, 0.08);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <div class="badge">项目内帮助文档</div>
+        <h1>飞书接入说明</h1>
+        <p class="muted">
+          这是一份项目内整理版操作说明，适用于当前平台的“消息渠道 / 飞书”接入流程。
+          页面内容根据公开帮助文档整理，并结合当前平台交互重新编排。
+        </p>
+        <nav class="nav">
+          <a href="/help/channels/feishu.html">飞书</a>
+          <a href="/help/channels/dingtalk.html">钉钉</a>
+          <a href="/help/channels/wechat.html">微信</a>
+          <a href="/help/channels/wecom.html">企业微信</a>
+          <a href="/help/channels/qq-bot.html">QQ Bot</a>
+        </nav>
+      </section>
+
+      <section class="card">
+        <h2>前置准备</h2>
+        <ol>
+          <li>确认 OpenClaw 已安装并可正常运行。</li>
+          <li>至少先配置一个可用模型，确保机器人有回复能力。</li>
+          <li>当前项目中，飞书消息能力按“内置渠道 + 配置凭据”方式接入，不需要额外安装插件。</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>飞书开放平台操作</h2>
+        <h3>1. 创建企业自建应用</h3>
+        <ol>
+          <li>进入飞书开放平台并登录企业账号。</li>
+          <li>创建“企业自建应用”。</li>
+          <li>记录应用名称，后续建议与机器人名称保持一致。</li>
+        </ol>
+
+        <h3>2. 获取凭据</h3>
+        <ol>
+          <li>进入应用详情页。</li>
+          <li>记录 <code>App ID</code>。</li>
+          <li>查看并妥善保存 <code>App Secret</code>。</li>
+        </ol>
+        <p class="note">App Secret 属于敏感凭据，不要发群、不要截图外传、不要写进公开仓库。</p>
+
+        <h3>3. 配置权限</h3>
+        <ol>
+          <li>打开“权限管理”。</li>
+          <li>为机器人补齐消息接收、消息发送、读取会话、群成员访问等所需权限。</li>
+          <li>如果飞书后台支持批量导入权限，可以直接用官方帮助中的权限清单导入。</li>
+        </ol>
+
+        <h3>4. 启用机器人并发布</h3>
+        <ol>
+          <li>在“应用能力”里启用机器人。</li>
+          <li>设置机器人名称和头像。</li>
+          <li>先创建版本，再申请发布。</li>
+          <li>等应用状态变成“已发布”后，再继续下一步。</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>平台内配置</h2>
+        <ol>
+          <li>进入本项目控制台的“消息渠道”。</li>
+          <li>在飞书卡片点击“配置凭据”。</li>
+          <li>填写 <code>App ID</code> 和 <code>App Secret</code>。</li>
+          <li>按需要配置默认路由和 Agent 绑定。</li>
+          <li>保存后导入到 OpenClaw。</li>
+          <li>重启 OpenClaw 网关。</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>事件订阅</h2>
+        <ol>
+          <li>回到飞书开放平台。</li>
+          <li>打开“事件与回调”。</li>
+          <li>选择长连接订阅方式。</li>
+          <li>订阅消息接收相关事件，例如收到消息时通知机器人的事件。</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>验收建议</h2>
+        <ul>
+          <li>先发一条私聊消息，确认机器人能回复。</li>
+          <li>再在群聊里 @ 机器人，确认群消息也能进到目标 Agent。</li>
+          <li>如果没有回复，先检查模型是否可用，再检查应用是否已发布、权限是否齐全、长连接是否已启用。</li>
+        </ul>
+        <p class="muted">来源说明：整理自飞牛帮助中心“飞牛 OpenClaw 配置飞书机器人教程”，抓取日期 2026-04-05。</p>
+      </section>
+    </main>
+  </body>
+</html>

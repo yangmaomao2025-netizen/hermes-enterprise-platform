@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>微信 ClawBot 接入说明</title>
+    <style>
+      :root { color-scheme: dark; --bg:#0b1220; --panel:#121b2c; --muted:#93a4bd; --text:#e8eef8; --line:#263248; --accent:#6cb6ff; --accent-soft:rgba(108,182,255,.12);}
+      *{box-sizing:border-box} body{margin:0;font:15px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:linear-gradient(180deg,#0b1220,#0f1728 42%,#101a2b);color:var(--text)}
+      .wrap{max-width:920px;margin:0 auto;padding:40px 20px 64px}.hero,.card{background:rgba(18,27,44,.92);border:1px solid var(--line);border-radius:18px;box-shadow:0 14px 40px rgba(0,0,0,.22)}.hero{padding:28px;margin-bottom:20px}.card{padding:24px 28px;margin-top:16px}
+      h1,h2,h3{margin:0 0 12px;line-height:1.3} h1{font-size:30px} h2{font-size:20px} h3{font-size:16px;margin-top:18px} .muted{color:var(--muted)}
+      .badge,.nav a{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--accent-soft);border:1px solid rgba(108,182,255,.18);color:#cfe7ff;text-decoration:none;font-size:13px}
+      .nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px} ol,ul{margin:8px 0 0 20px;padding:0}
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <div class="badge">项目内帮助文档</div>
+        <h1>微信 ClawBot 接入说明</h1>
+        <p class="muted">当前平台把微信定义为“扫码绑定”接入，不需要手工填写凭据。</p>
+        <nav class="nav">
+          <a href="/help/channels/feishu.html">飞书</a>
+          <a href="/help/channels/dingtalk.html">钉钉</a>
+          <a href="/help/channels/wechat.html">微信</a>
+          <a href="/help/channels/wecom.html">企业微信</a>
+          <a href="/help/channels/qq-bot.html">QQ Bot</a>
+        </nav>
+      </section>
+
+      <section class="card">
+        <h2>前置准备</h2>
+        <ol>
+          <li>确认 OpenClaw 可正常运行，并且已经配置好模型。</li>
+          <li>手机微信升级到较新的版本。</li>
+          <li>确认当前微信客户端已经具备 ClawBot 功能入口。</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>确认微信具备 ClawBot 功能</h2>
+        <ol>
+          <li>打开微信设置。</li>
+          <li>进入插件或相关功能入口。</li>
+          <li>能看到微信 ClawBot 时，再继续绑定流程。</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>平台内绑定步骤</h2>
+        <ol>
+          <li>进入“消息渠道”。</li>
+          <li>在微信卡片点击“扫码绑定”。</li>
+          <li>系统会生成二维码或登录输出。</li>
+          <li>使用手机微信扫码确认绑定。</li>
+          <li>完成绑定后导入到 OpenClaw，并重启网关。</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>验收建议</h2>
+        <ul>
+          <li>用手机向机器人发送一条测试消息，确认能收到回复。</li>
+          <li>如果绑定失败，先检查微信版本，再重新生成二维码。</li>
+        </ul>
+        <p class="muted">来源说明：整理自飞牛帮助中心“飞牛 OpenClaw 配置微信 ClawBot 教程”，抓取日期 2026-04-05。</p>
+      </section>
+    </main>
+  </body>
+</html>

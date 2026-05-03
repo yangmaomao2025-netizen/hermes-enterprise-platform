@@ -1,0 +1,124 @@
+{
+  "service": {
+    "name": "OpenClaw本地服务",
+    "version": "OpenClaw",
+    "port": "18789",
+    "access": "浏览器访问",
+    "openUrl": "http://127.0.0.1:18789/",
+    "statusCommand": "openclaw health"
+  },
+  "actions": [
+    {
+      "id": "gateway_start",
+      "title": "启动",
+      "type": "服务控制",
+      "description": "启动 OpenClaw Gateway 服务。",
+      "command": "openclaw gateway start",
+      "path": ""
+    },
+    {
+      "id": "gateway_stop",
+      "title": "停止",
+      "type": "服务控制",
+      "description": "停止 OpenClaw Gateway 服务。",
+      "command": "openclaw gateway stop",
+      "path": ""
+    },
+    {
+      "id": "gateway_restart",
+      "title": "重启",
+      "type": "服务控制",
+      "description": "重启 OpenClaw Gateway 服务。",
+      "command": "openclaw gateway restart",
+      "path": ""
+    },
+    {
+      "id": "check_updates",
+      "title": "检查更新",
+      "type": "服务控制",
+      "description": "检查 OpenClaw 可用更新版本。",
+      "command": "openclaw update status",
+      "path": ""
+    },
+    {
+      "id": "gateway_health",
+      "title": "Gateway 健康检查",
+      "type": "原生命令",
+      "description": "检查 Gateway 是否在线。",
+      "command": "openclaw health",
+      "path": ""
+    },
+    {
+      "id": "gateway_status",
+      "title": "Gateway 状态",
+      "type": "原生命令",
+      "description": "查看 Gateway 当前运行状态。",
+      "command": "openclaw gateway status",
+      "path": ""
+    },
+    {
+      "id": "channels_login",
+      "title": "渠道登录",
+      "type": "原生命令",
+      "description": "为渠道发起登录或配对。",
+      "command": "openclaw channels login --channel <channel>",
+      "path": "/console/channels"
+    },
+    {
+      "id": "channels_list",
+      "title": "渠道列表",
+      "type": "原生命令",
+      "description": "查看当前已接入渠道和认证情况。",
+      "command": "openclaw channels list --json",
+      "path": "/console/channels"
+    },
+    {
+      "id": "models_status",
+      "title": "模型状态",
+      "type": "原生命令",
+      "description": "查看模型认证与可用状态。",
+      "command": "openclaw models status",
+      "path": "/console/models"
+    },
+    {
+      "id": "sessions_list",
+      "title": "会话列表",
+      "type": "原生命令",
+      "description": "查看当前会话与最近活跃会话。",
+      "command": "openclaw sessions --json",
+      "path": "/console/web-channel"
+    },
+    {
+      "id": "openclaw_upgrade",
+      "title": "OpenClaw 升级",
+      "type": "官方升级",
+      "description": "按官方推荐方式升级到最新版本。",
+      "command": "openclaw update --yes",
+      "path": ""
+    },
+    {
+      "id": "config_file",
+      "title": "配置路径",
+      "type": "运维入口",
+      "description": "查看当前生效的 OpenClaw 配置文件路径。",
+      "command": "openclaw config file",
+      "path": ""
+    },
+    {
+      "id": "logs_recent",
+      "title": "近期日志",
+      "type": "运维入口",
+      "description": "读取最近的 Gateway 日志输出。",
+      "command": "openclaw logs --limit 80 --plain",
+      "path": "/console/logs"
+    },
+    {
+      "id": "doctor_scan",
+      "title": "系统诊断",
+      "type": "运维入口",
+      "description": "执行 OpenClaw 健康检查与诊断。",
+      "command": "openclaw doctor --non-interactive",
+      "path": ""
+    }
+  ]
+}

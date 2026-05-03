@@ -1,0 +1,365 @@
+{
+  "generatedAt": "2026-05-04",
+  "sourceFile": "docs/肺癌-全样本数据.xlsx",
+  "cohortDefinition": "按诊断文本中出现“肺恶性肿瘤 / 肺癌 / ICD编码 C34”等规则识别肺癌相关病例。",
+  "overview": {
+    "totalRows": 20966,
+    "lungRows": 8106,
+    "femaleRows": 4460,
+    "maleRows": 3646,
+    "meanAge": 68.1,
+    "medianAge": 69.5,
+    "femaleShare": 55.0,
+    "topAgeBand": "70-79"
+  },
+  "charts": {
+    "sexDistribution": [
+      {
+        "label": "女性",
+        "value": 4460
+      },
+      {
+        "label": "男性",
+        "value": 3646
+      }
+    ],
+    "ageBands": [
+      {
+        "label": "<40",
+        "value": 127
+      },
+      {
+        "label": "40-49",
+        "value": 427
+      },
+      {
+        "label": "50-59",
+        "value": 1179
+      },
+      {
+        "label": "60-69",
+        "value": 2498
+      },
+      {
+        "label": "70-79",
+        "value": 2923
+      },
+      {
+        "label": "80+",
+        "value": 952
+      },
+      {
+        "label": "未知",
+        "value": 0
+      }
+    ],
+    "topCoDiseases": [
+      {
+        "label": "肺脾气虚证",
+        "value": 1852
+      },
+      {
+        "label": "咳嗽",
+        "value": 220
+      },
+      {
+        "label": "高血压",
+        "value": 214
+      },
+      {
+        "label": "肺积",
+        "value": 188
+      },
+      {
+        "label": "高脂血症",
+        "value": 155
+      },
+      {
+        "label": "气阴两虚证",
+        "value": 151
+      },
+      {
+        "label": "甲状腺恶性肿瘤",
+        "value": 150
+      },
+      {
+        "label": "肺脾两虚证",
+        "value": 136
+      },
+      {
+        "label": "疼痛",
+        "value": 125
+      },
+      {
+        "label": "肺部感染",
+        "value": 114
+      }
+    ],
+    "topExamParts": [
+      {
+        "label": "胸部平扫",
+        "value": 5078
+      },
+      {
+        "label": "甲状腺",
+        "value": 3296
+      },
+      {
+        "label": "腹部系",
+        "value": 2618
+      },
+      {
+        "label": "上下左右肢请注明",
+        "value": 1811
+      },
+      {
+        "label": "肝",
+        "value": 1776
+      },
+      {
+        "label": "胆",
+        "value": 1774
+      },
+      {
+        "label": "胰腺",
+        "value": 1773
+      },
+      {
+        "label": "脾脏",
+        "value": 1753
+      },
+      {
+        "label": "乳腺",
+        "value": 1726
+      },
+      {
+        "label": "双肾",
+        "value": 1253
+      }
+    ],
+    "topDrugs": [
+      {
+        "label": "茯苓(茯苓)[2*6]",
+        "value": 2057
+      },
+      {
+        "label": "茯苓",
+        "value": 1748
+      },
+      {
+        "label": "陈皮(陈皮)[2*6]",
+        "value": 1446
+      },
+      {
+        "label": "生黄芪(生黄芪)[2*6]",
+        "value": 1395
+      },
+      {
+        "label": "陈皮",
+        "value": 1222
+      },
+      {
+        "label": "姜半夏(姜半夏)[2*7]",
+        "value": 1138
+      },
+      {
+        "label": "浙贝母(浙贝母)[2*6]",
+        "value": 1096
+      },
+      {
+        "label": "生黄芪",
+        "value": 1064
+      },
+      {
+        "label": "生甘草(生甘草)[2*6]",
+        "value": 1043
+      },
+      {
+        "label": "姜半夏",
+        "value": 1040
+      }
+    ],
+    "topAbnormalLabs": [
+      {
+        "label": "*胆固醇",
+        "value": 533,
+        "total": 1826,
+        "abnormal_rate": 29.2,
+        "high_count": 324,
+        "low_count": 209
+      },
+      {
+        "label": "*白蛋白",
+        "value": 587,
+        "total": 2088,
+        "abnormal_rate": 28.1,
+        "high_count": 337,
+        "low_count": 250
+      },
+      {
+        "label": "*高密度脂蛋白胆固醇",
+        "value": 504,
+        "total": 1822,
+        "abnormal_rate": 27.7,
+        "high_count": 321,
+        "low_count": 183
+      },
+      {
+        "label": "肾小球滤过率（eGFR)",
+        "value": 738,
+        "total": 2700,
+        "abnormal_rate": 27.3,
+        "high_count": 402,
+        "low_count": 336
+      },
+      {
+        "label": "*甘油三酯",
+        "value": 495,
+        "total": 1828,
+        "abnormal_rate": 27.1,
+        "high_count": 320,
+        "low_count": 175
+      },
+      {
+        "label": "*总蛋白",
+        "value": 562,
+        "total": 2090,
+        "abnormal_rate": 26.9,
+        "high_count": 286,
+        "low_count": 276
+      },
+      {
+        "label": "*尿酸",
+        "value": 550,
+        "total": 2053,
+        "abnormal_rate": 26.8,
+        "high_count": 330,
+        "low_count": 220
+      },
+      {
+        "label": "*葡萄糖",
+        "value": 492,
+        "total": 1841,
+        "abnormal_rate": 26.7,
+        "high_count": 298,
+        "low_count": 194
+      },
+      {
+        "label": "D-二聚体",
+        "value": 151,
+        "total": 575,
+        "abnormal_rate": 26.3,
+        "high_count": 86,
+        "low_count": 65
+      },
+      {
+        "label": "*肌酐",
+        "value": 535,
+        "total": 2063,
+        "abnormal_rate": 25.9,
+        "high_count": 303,
+        "low_count": 232
+      },
+      {
+        "label": "*尿素",
+        "value": 530,
+        "total": 2050,
+        "abnormal_rate": 25.9,
+        "high_count": 309,
+        "low_count": 221
+      },
+      {
+        "label": "CD3+CD25+细胞",
+        "value": 783,
+        "total": 3038,
+        "abnormal_rate": 25.8,
+        "high_count": 350,
+        "low_count": 433
+      }
+    ]
+  },
+  "findings": [
+    "肺癌相关病例共识别 8106 例，占原始表 20966 行记录中的 38.7%。",
+    "队列平均年龄 68.1 岁，中位年龄 69.5 岁，年龄高峰落在 70-79。",
+    "女性 4460 例，男性 3646 例，女性占比 55.0%。",
+    "最常见的共现诊断/证候是 肺脾气虚证，出现 1852 次。",
+    "最常见检查部位是 胸部平扫，出现 5078 次。"
+  ],
+  "analysisPlan": [
+    {
+      "title": "肺癌人群画像",
+      "question": "肺癌相关病例的人口学结构是什么样？",
+      "methods": [
+        "描述性统计",
+        "构成比分析"
+      ],
+      "charts": [
+        "性别分布条形图",
+        "年龄分层柱状图"
+      ],
+      "status": "ready"
+    },
+    {
+      "title": "共病与证候聚类",
+      "question": "肺癌病例最常见的伴随疾病和中医证候是什么？",
+      "methods": [
+        "词项频次统计",
+        "Top-N排序"
+      ],
+      "charts": [
+        "共现诊断条形图"
+      ],
+      "status": "ready"
+    },
+    {
+      "title": "检查资源分布",
+      "question": "肺癌相关患者最常触发哪些检查部位和检查路径？",
+      "methods": [
+        "检查部位频数分析"
+      ],
+      "charts": [
+        "检查部位条形图"
+      ],
+      "status": "ready"
+    },
+    {
+      "title": "化验异常谱",
+      "question": "哪些检验项目的异常率最高？",
+      "methods": [
+        "异常率统计",
+        "高低异常拆分"
+      ],
+      "charts": [
+        "异常率排行图",
+        "高低异常堆叠条形图"
+      ],
+      "status": "ready"
+    },
+    {
+      "title": "用药结构观察",
+      "question": "肺癌相关病例最常出现的药物是什么？",
+      "methods": [
+        "药品名称频数统计"
+      ],
+      "charts": [
+        "高频药物条形图"
+      ],
+      "status": "ready"
+    },
+    {
+      "title": "下一阶段建模",
+      "question": "如果补充分期、治疗结局、随访时间，还能做什么？",
+      "methods": [
+        "Logistic回归",
+        "Cox生存分析",
+        "治疗方案分层比较"
+      ],
+      "charts": [
+        "森林图",
+        "KM曲线",
+        "疗效比较图"
+      ],
+      "status": "need_more_fields"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QQ Bot 接入说明</title>
+    <style>
+      :root { color-scheme: dark; --bg:#0b1220; --panel:#121b2c; --muted:#93a4bd; --text:#e8eef8; --line:#263248; --accent:#6cb6ff; --accent-soft:rgba(108,182,255,.12);}
+      *{box-sizing:border-box} body{margin:0;font:15px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:linear-gradient(180deg,#0b1220,#0f1728 42%,#101a2b);color:var(--text)}
+      .wrap{max-width:920px;margin:0 auto;padding:40px 20px 64px}.hero,.card{background:rgba(18,27,44,.92);border:1px solid var(--line);border-radius:18px;box-shadow:0 14px 40px rgba(0,0,0,.22)}.hero{padding:28px;margin-bottom:20px}.card{padding:24px 28px;margin-top:16px}
+      h1,h2{margin:0 0 12px;line-height:1.3} h1{font-size:30px} h2{font-size:20px} .muted{color:var(--muted)}
+      .badge,.nav a{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--accent-soft);border:1px solid rgba(108,182,255,.18);color:#cfe7ff;text-decoration:none;font-size:13px}
+      .nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px} ol,ul{margin:8px 0 0 20px;padding:0} code{padding:2px 6px;border-radius:8px;background:rgba(255,255,255,.06);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px}
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <div class="badge">项目内帮助文档</div>
+        <h1>QQ Bot 接入说明</h1>
+        <p class="muted">当前平台将 QQ Bot 定义为“配置凭据”方式接入，不在页面中单独提供插件安装动作。</p>
+        <nav class="nav">
+          <a href="/help/channels/feishu.html">飞书</a>
+          <a href="/help/channels/dingtalk.html">钉钉</a>
+          <a href="/help/channels/wechat.html">微信</a>
+          <a href="/help/channels/wecom.html">企业微信</a>
+          <a href="/help/channels/qq-bot.html">QQ Bot</a>
+        </nav>
+      </section>
+
+      <section class="card">
+        <h2>前置准备</h2>
+        <ol>
+          <li>确认 OpenClaw 与模型服务已正常工作。</li>
+          <li>在 QQ Bot 开发平台创建机器人应用。</li>
+          <li>准备机器人应用的 <code>App ID</code> 与 <code>App Secret</code>。</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>平台内配置</h2>
+        <ol>
+          <li>进入“消息渠道”。</li>
+          <li>在 QQ Bot 卡片点击“配置凭据”。</li>
+          <li>填写 <code>App ID</code> 与 <code>App Secret</code>。</li>
+          <li>配置默认路由和 Agent 绑定。</li>
+          <li>保存后导入到 OpenClaw，并重启网关。</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>验收建议</h2>
+        <ul>
+          <li>向 QQ Bot 发送测试消息，确认机器人能进入目标 Agent 并产生回复。</li>
+          <li>如果无响应，先检查凭据、渠道启用状态、模型和路由规则。</li>
+        </ul>
+        <p class="muted">来源说明：本页为项目内整理版，结合当前平台字段与 QQ Bot 接入要求编写，生成日期 2026-04-05。</p>
+      </section>
+    </main>
+  </body>
+</html>

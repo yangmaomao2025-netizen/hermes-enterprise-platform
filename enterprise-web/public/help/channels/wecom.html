@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>企业微信接入说明</title>
+    <style>
+      :root { color-scheme: dark; --bg:#0b1220; --panel:#121b2c; --muted:#93a4bd; --text:#e8eef8; --line:#263248; --accent:#6cb6ff; --accent-soft:rgba(108,182,255,.12); --warn:rgba(255,196,89,.08);}
+      *{box-sizing:border-box} body{margin:0;font:15px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:linear-gradient(180deg,#0b1220,#0f1728 42%,#101a2b);color:var(--text)}
+      .wrap{max-width:920px;margin:0 auto;padding:40px 20px 64px}.hero,.card{background:rgba(18,27,44,.92);border:1px solid var(--line);border-radius:18px;box-shadow:0 14px 40px rgba(0,0,0,.22)}.hero{padding:28px;margin-bottom:20px}.card{padding:24px 28px;margin-top:16px}
+      h1,h2,h3{margin:0 0 12px;line-height:1.3} h1{font-size:30px} h2{font-size:20px} h3{font-size:16px;margin-top:18px} .muted{color:var(--muted)}
+      .badge,.nav a{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:var(--accent-soft);border:1px solid rgba(108,182,255,.18);color:#cfe7ff;text-decoration:none;font-size:13px}
+      .nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px} ol,ul{margin:8px 0 0 20px;padding:0} code{padding:2px 6px;border-radius:8px;background:rgba(255,255,255,.06);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px}
+      .note{padding:12px 14px;border-radius:14px;border:1px solid rgba(255,196,89,.22);background:var(--warn)}
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <div class="badge">项目内帮助文档</div>
+        <h1>企业微信接入说明</h1>
+        <p class="muted">当前平台将企业微信定义为“安装插件 / 配置凭据”两步式接入。</p>
+        <nav class="nav">
+          <a href="/help/channels/feishu.html">飞书</a>
+          <a href="/help/channels/dingtalk.html">钉钉</a>
+          <a href="/help/channels/wechat.html">微信</a>
+          <a href="/help/channels/wecom.html">企业微信</a>
+          <a href="/help/channels/qq-bot.html">QQ Bot</a>
+        </nav>
+      </section>
+
+      <section class="card">
+        <h2>接入策略</h2>
+        <ol>
+          <li>先确认企业微信插件已经安装并可被 OpenClaw 识别。</li>
+          <li>插件就绪后，再在平台里配置凭据。</li>
+          <li>企业微信通常需要 <code>Corp ID</code>、<code>Secret</code>，部分场景还需要 <code>Agent ID</code>。</li>
+        </ol>
+        <p class="note">如果页面上主按钮显示“安装插件”，说明当前平台还没有从 OpenClaw 插件清单中识别到企业微信插件。</p>
+      </section>
+
+      <section class="card">
+        <h2>企业微信后台准备</h2>
+        <ol>
+          <li>登录企业微信管理后台。</li>
+          <li>创建或选择一个自建应用。</li>
+          <li>记录企业 <code>Corp ID</code>。</li>
+          <li>记录应用 <code>Secret</code>。</li>
+          <li>如果你的部署方案需要，记录 <code>Agent ID</code>。</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>平台内配置</h2>
+        <ol>
+          <li>如果插件未安装，先完成插件安装。</li>
+          <li>进入“消息渠道”，在企业微信卡片点击“配置凭据”。</li>
+          <li>填写 <code>Corp ID</code> 与 <code>Secret</code>。</li>
+          <li>如有需要，在高级配置中补充 <code>Agent ID</code>。</li>
+          <li>配置默认路由和 Agent 绑定。</li>
+          <li>保存、导入 OpenClaw，并重启网关。</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>验收建议</h2>
+        <ul>
+          <li>先确认插件清单里企业微信处于已安装状态。</li>
+          <li>再确认渠道账号状态为已启用、默认路由存在、模型可用。</li>
+        </ul>
+        <p class="muted">来源说明：本页为项目内整理版，结合企业微信常规自建应用配置流程与当前平台接入方式编写，生成日期 2026-04-05。</p>
+      </section>
+    </main>
+  </body>
+</html>
